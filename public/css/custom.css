@@ -1,0 +1,38 @@
+/* Global custom styles (used alongside Tailwind) */
+:root{--brand:#2563eb;--danger:#dc2626;--muted:#6b7280;--surface:#ffffff}
+body{font-family:Instrument Sans,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.5;color:#1b1b18;background:#fdfdfc}
+.container{max-width:940px;margin:0 auto;padding:1rem}
+/* Nav */
+nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.5rem 0}
+nav .brand{font-weight:700;font-size:1.125rem;color:inherit;text-decoration:none}
+/* Buttons */
+.btn{display:inline-block;padding:.4rem .75rem;border-radius:.375rem;border:1px solid transparent;text-decoration:none;color:inherit;background:transparent;cursor:pointer;font-size:.95rem}
+.btn:hover{opacity:.95}
+.btn-primary{background:var(--brand);color:#fff;border-color:var(--brand)}
+.btn-outline{background:transparent;border-color:#e6e6e6;color:var(--muted)}
+.btn-link{background:transparent;border:none;color:var(--brand);padding:0}
+.btn-danger{background:transparent;border-color:transparent;color:var(--danger)}
+.btn-sm{padding:.2rem .45rem;font-size:.85rem}
+/* Table */
+.debt-table{width:100%;border-collapse:collapse;background:var(--surface);border-radius:.375rem;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.debt-table thead th{background:#f3f4f6;padding:.6rem .75rem;text-align:left;font-weight:600;color:#374151;font-size:.875rem}
+.debt-table tbody td{padding:.6rem .75rem;border-top:1px solid #eef2f6;color:#374151}
+.debt-table tr{vertical-align:middle}
+/* Forms */
+.form-control{display:block;width:100%;padding:.5rem .75rem;border:1px solid #e6e6e6;border-radius:.25rem;margin:.35rem 0;background:#fff}
+label{display:block;margin:.25rem 0;font-weight:600}
+/* Flash */
+.flash{padding:.65rem .85rem;border-radius:.375rem;background:#ecfdf5;color:#14532d;border:1px solid #bbf7d0;margin-bottom:1rem}
+/* Small helpers */
+.inline{display:inline-block}
+.mb-2{margin-bottom:.5rem}
+.text-muted{color:var(--muted)}
+@media(min-width:1024px){.container{padding:1.5rem}}
+
+/* Due-date alert */
+.due-alert{color:#dc2626;font-weight:700;animation:blink 1s infinite}
+@keyframes blink{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
+
+/* Alert variants */
+.alert-danger{padding:.6rem .85rem;border-radius:.375rem;background:#fff1f2;color:#7f1d1d;border:1px solid #fecaca;margin-bottom:1rem}
+.alert-warning{padding:.6rem .85rem;border-radius:.375rem;background:#fff7ed;color:#92400e;border:1px solid #fed7aa;margin-bottom:1rem} 
