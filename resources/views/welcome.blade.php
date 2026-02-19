@@ -5,14 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Parādu Kontrole</title>
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-
     <style>
         body {
             margin: 0;
             font-family: 'Inter', sans-serif;
-            background: linear-gradient(135deg, #4f46e5, #9333ea);
-            color: white;
+            background-color: white; 
             display: flex;
             justify-content: center;
             align-items: center;
@@ -25,43 +22,48 @@
         }
 
         h1 {
-            font-size: 42px;
+            font-size: 36px;
             margin-bottom: 20px;
         }
 
         p {
-            font-size: 20px;
-            margin-bottom: 40px;
-            opacity: 0.9;
+            font-size: 18px;
+            margin-bottom: 30px;
+            line-height: 1.5;
         }
 
         .buttons a {
             text-decoration: none;
-            padding: 14px 28px;
-            margin: 10px;
-            border-radius: 8px;
+            padding: 12px 24px;
+            margin: 8px;
+            border-radius: 6px;
             font-weight: 600;
             transition: 0.3s;
         }
 
         .register {
-            background-color: white;
-            color: #4f46e5;
-        }
-
-        .login {
-            border: 2px solid white;
+            background-color: #ef360c; 
             color: white;
         }
 
-        .buttons a:hover {
-            opacity: 0.8;
+        .login {
+            border: 2px solid #2b22e1;
+            color: #4f46e5;
         }
 
-        footer {
-            margin-top: 40px;
-            font-size: 14px;
-            opacity: 0.8;
+        .buttons a:hover {
+            opacity: 0.85;
+        }
+
+        .image-container {
+            margin-top: 30px;
+        }
+
+        .image-container img {
+            width: 100%;
+            max-width: 500px; 
+            border-radius: 8px;
+            box-shadow: 1px 1px 8px rgba(0,0,0,0.2);
         }
     </style>
 </head>
@@ -72,8 +74,7 @@
 
         <p>
             Tad šeit ir risinājums!  
-            Vienkārša un ērta sistēma, kur vari sekot līdzi saviem parādiem,
-            termiņiem un maksājumiem vienuviet.
+            Vienkārša un ērta sistēma, kur vari sekot līdzi saviem parādiem, termiņiem un maksājumiem vienuviet.
         </p>
 
         <div class="buttons">
@@ -81,9 +82,10 @@
             <a href="/login" class="login">Pieslēgties</a>
         </div>
 
-        <footer>
-            © {{ date('Y') }} Parādu Kontroles Sistēma
-        </footer>
+        <div class="image-container">
+            <img src="{{ asset('images/parads.png') }}" alt="Apraksts par bildi">
+        </div>
+
     </div>
 
 </body>

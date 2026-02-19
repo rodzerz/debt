@@ -6,16 +6,16 @@
     <form method="POST" action="{{ route('debts.store') }}" onsubmit="disableButton(this)">
         @csrf
         <label>Vārds</label>
-        <input class="form-control" type="text" name="vards" value="{{ old('vards') }}">
+        <input class="form-control" type="text" name="vards" value="{{ old('vards') }}" required>
 
         <label>Summa</label>
-        <input class="form-control" type="text" name="summa" value="{{ old('summa') }}">
+        <input class="form-control" type="text" name="summa" value="{{ old('summa') }}" required>
 
         <label>Valūta</label>
-        <input class="form-control" type="text" name="valuta" value="{{ old('valuta', 'EUR') }}">
+        <input class="form-control" type="text" name="valuta" value="{{ old('valuta', 'EUR') }}" required>
 
         <label>Datums līdz</label>
-        <input class="form-control" type="date" name="datums_lidz" value="{{ old('datums_lidz') }}">
+        <input class="form-control" type="date" name="datums_lidz" value="{{ old('datums_lidz') }}" required>
 
         <label>Apraksts</label>
         <textarea class="form-control" name="apraksts">{{ old('apraksts') }}</textarea>

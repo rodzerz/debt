@@ -19,7 +19,16 @@ class AuthController extends Controller
         $request->validate([
             'name' => 'required|string|max:255',
             'email' => 'required|email|unique:users',
-            'password' => 'required|min:6|confirmed'
+            'password' => 'required|min:6|confirmed',
+             'password' => [
+        'required',
+        'string',
+        'min:8',            
+        'regex:/[a-z]/',     
+        'regex:/[A-Z]/',     
+        'regex:/[0-9]/',     
+        'confirmed'          
+        ],
         ]);
 
         $user = User::create([
@@ -55,12 +64,13 @@ class AuthController extends Controller
         ]);
     }
 
-    public function logout(Request $request)
-    {
-        Auth::logout();
-        $request->session()->invalidate();
-        $request->session()->regenerateToken();
+   public function logout(Request $request)
+{
+    auth()->logout(); 
+    $request->session()->invalidate(); 
+    $request->session()->regenerateToken();
 
-        return redirect('/login');
-    }
+    return redirect('/'); 
+}
+
 }

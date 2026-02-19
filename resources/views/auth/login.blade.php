@@ -13,17 +13,19 @@
         </div>
     @endif
 
-    <form method="POST" action="/login">
-        @csrf
+   <form method="POST" action="/login" autocomplete="off">
+    @csrf
 
-        <label>Email</label>
-        <input class="form-control" type="email" name="email" placeholder="Epasts" required value="{{ old('email') }}">
+    <label>Email</label>
+    <input class="form-control" type="email" name="email" autocomplete="new-email" value="">
 
-        <label>Parole</label>
-        <input class="form-control" type="password" name="password" placeholder="Parole" required>
+    <label>Parole</label>
+    <input class="form-control" type="password" name="password" autocomplete="new-password" required>
 
-        <button class="btn btn-primary" type="submit">Ielogoties</button>
-    </form>
+    <button class="btn btn-primary" type="submit">Ielogoties</button>
+</form>
+
+
 
     <a class="btn btn-outline inline mb-2" href="/register">Nav konta? Reģistrēties</a>
 @endsection
